@@ -65,7 +65,7 @@ SwitchBoard >> readFromValueAssignment: tokens [
 	wire := wires at: wireId ifAbsent: [ Wire new id: wireId; yourself ].
 	wire signal: signal.
 	
-	wires at: wire put: wire
+	wires at: wireId put: wire
 ]
 
 { #category : 'initialization' }
