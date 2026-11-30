@@ -1,9 +1,9 @@
 Class {
 	#name : 'WireTest',
 	#superclass : 'TestCase',
-	#category : 'AdventOfCode2015-day7Tests',
+	#category : 'AdventOfCode2015-day7-Tests',
 	#package : 'AdventOfCode2015',
-	#tag : 'day7Tests'
+	#tag : 'day7-Tests'
 }
 
 { #category : 'tests' }
